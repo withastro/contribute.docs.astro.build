@@ -18,7 +18,7 @@ jobs:
         wrangler.jsonc
       install-command: pnpm install
       build-command: pnpm run build
-      node-version: "24.22.3"
+      node-version: "24.24.0"
       package-manager: pnpm
     secrets:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
